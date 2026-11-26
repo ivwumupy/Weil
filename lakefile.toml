@@ -1,0 +1,15 @@
+name = "ZhangWeilII"
+defaultTargets = ["ZhangWeilII"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks"
+rev = "f56a316ddf7a930906d88b78d6f9a2668cffd0cf"
+
+[[lean_lib]]
+name = "ZhangWeilII"
